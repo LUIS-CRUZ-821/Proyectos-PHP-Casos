@@ -1,0 +1,132 @@
+/* ==========================================================================
+   HOJA DE ESTILOS - CONTROL DE PRODUCTOS (LÍNEA VERDE ORGÁNICA)
+   ========================================================================== */
+
+body {
+    /* Evolución tipográfica a fuentes geométricas limpias y legibles */
+    font-family: 'Century Gothic', 'Montserrat', 'Segoe UI', Tahoma, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: #2e4030; /* Tono verde grafito oscuro para máxima legibilidad */
+    /* Degradado tricolor sutil en base a verdes claros orgánicos */
+    background: linear-gradient(180deg, #f1f8e9 0%, #f9fbf7 45%, #ffffff 100%);
+    min-height: 100vh;
+    margin: 0;
+}
+
+#centrado {
+    text-align: center;
+}
+
+header,
+section,
+footer {
+    padding: 0 1rem;
+}
+
+header {
+    padding-top: 1rem;
+}
+
+h2#centrado {
+    margin: 0 0 0.5rem;
+    color: #1b5e20; /* Verde profundo institucional */
+    letter-spacing: 0.03em;
+    font-weight: 600;
+}
+
+h4#centrado {
+    margin: 1rem 0 0.75rem;
+    color: #2e7d32; /* Verde medio para realces y subtítulos */
+    font-weight: 600;
+}
+
+h6#centrado {
+    margin: 2rem 0 1rem;
+    color: #617d65; /* Verde musgo desaturado elegante para el pie de página */
+    font-weight: normal;
+}
+
+table {
+    margin: 1rem auto;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    /* Sombra suavizada integrada con la nueva tonalidad del sistema */
+    box-shadow: 0 4px 18px rgba(27, 94, 32, 0.06);
+}
+
+img {
+    margin: 0.75rem auto;
+    display: block;
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+th,
+td {
+    border: 1px solid #c8e6c9; /* Bordes verde claro sutiles para aligerar la cuadrícula */
+    padding: 10px 14px;
+}
+
+table th {
+    /* Degradado premium para cabeceras en sintonía con el nuevo esquema */
+    background: linear-gradient(180deg, #c8e6c9 0%, #a5d6a7 100%);
+    color: #1b5e20; /* Texto en verde oscuro de alto contraste */
+}
+
+a {
+    color: #2e7d32; /* Enlaces en verde corporativo */
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+input[type="text"] {
+    padding: 7px 11px;
+    border: 1px solid #a5d6a7; /* Borde verde suave */
+    border-radius: 5px;
+    font: inherit;
+    min-width: 8em;
+    background: #f9fbf7; /* Fondo sutilmente teñido */
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #4caf50; /* Foco interactivo verde brillante */
+    box-shadow: 0 0 0 2px rgba(76, 175, 80, 0.2);
+}
+
+input[type="submit"] {
+    padding: 8px 16px;
+    margin: 3px 2px;
+    border: 1px solid #2e7d32;
+    border-radius: 6px;
+    /* Botón principal con degradado verde vivo y terminación profesional */
+    background: linear-gradient(180deg, #4caf50 0%, #2e7d32 100%);
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+}
+
+input[type="submit"]:hover {
+    filter: brightness(1.06); /* Brillo sutil por hardware al pasar el mouse */
+}
+
+#resaltado {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 22px;
+}
+
+#derecha {
+    text-align: right;
+}
+
+#totales {
+    font-family: "Trebuchet MS", sans-serif;
+    font-size: 22px;
+    text-align: right;
+}

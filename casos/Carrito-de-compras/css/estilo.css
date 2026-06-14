@@ -1,0 +1,248 @@
+/* ==========================================================================
+   HOJA DE ESTILOS - CARRITO DE COMPRAS (DISTRIBUCIÓN ORIGINAL + COLORES VERDES)
+   ========================================================================== */
+
+:root {
+    /* Paleta de Colores Renovada (Gama Verde) */
+    --color-primario: #2e7d32;         /* Verde medio para botones y bordes activos */
+    --color-primario-claro: #4caf50;   /* Verde vivo para efectos y degradados */
+    --color-primario-oscuro: #1b5e20;  /* Verde oscuro para títulos y encabezados principales */
+    --color-fondo: #e8f5e9;            /* Fondo verde menta muy sutil */
+    --color-superficie: #ffffff;       /* Blanco puro para las tarjetas y contenedores */
+    --color-texto: #1a237e;            /* Azul marino muy oscuro para máxima legibilidad del texto */
+    --color-texto-suave: #37474f;      /* Gris pizarra para textos secundarios */
+    --color-borde: #c8e6c9;            /* Verde pastel suave para divisiones de tablas y celdas */
+    --color-th: #d0edd2;               /* Fondo base para las cabeceras de las tablas */
+    --sombra-suave: 0 8px 28px rgba(46, 125, 50, 0.08);
+    --radio: 10px;
+    --radio-chico: 6px;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    /* Tipografía Geométrica y Moderna de alta legibilidad */
+    font-family: 'Century Gothic', 'Montserrat', 'Trebuchet MS', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--color-texto);
+    /* Degradado Lila Pastel Suave y Luminoso solicitado para el fondo general */
+    background: linear-gradient(135deg, #e8def2 0%, #f6f0fa 50%, #ffffff 100%);
+    background-attachment: fixed;
+}
+
+/* Alineación de encabezados principales */
+h1, h2, h3, h5, p {
+    text-align: center;
+    color: var(--color-primario-oscuro);
+}
+
+h1 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    margin-bottom: 0.2rem;
+}
+
+/* Estructura y Distribución de la Tabla (RESTAURADA) */
+table {
+    width: 900px;         /* Ancho fijo exacto para que no se estire a los lados */
+    margin: 20px auto;    /* Centra la tabla perfectamente en la pantalla */
+    border-collapse: separate;
+    border-spacing: 0;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-chico);
+    background-color: var(--color-superficie);
+    box-shadow: var(--sombra-suave);
+    overflow: hidden;
+}
+
+/* Ajuste específico para las celdas */
+table td {
+    padding: 12px 20px;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--color-borde);
+    color: var(--color-texto);
+}
+
+table th {
+    padding: 12px 20px;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-primario-oscuro);
+    background: linear-gradient(180deg, var(--color-th) 0%, #a5d6a7 100%);
+    border-bottom: 2px solid var(--color-primario);
+    font-weight: bold;
+}
+
+table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Primera fila donde está el banner de ABARROTES */
+table tr:first-child td {
+    text-align: center;
+    padding: 0; /* Quitamos padding para que el banner llene bien su espacio si es necesario */
+    background: linear-gradient(180deg, #f1f8f3 0%, var(--color-superficie) 100%);
+}
+
+/* Filas Intercaladas (Zebra Striping) */
+tbody tr:nth-child(even) td {
+    background: rgba(46, 125, 50, 0.02);
+}
+
+/* Efecto Hover al pasar por las filas */
+tbody tr:hover td {
+    background: rgba(46, 125, 50, 0.07);
+    transition: background 0.15s ease;
+}
+
+/* Inputs, Selectores y Formularios */
+select, input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 8px 12px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--color-texto);
+    background-color: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-chico);
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+select:focus, input:focus {
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px rgba(46, 125, 50, 0.15);
+}
+
+/* Botón de Compra */
+input[type="submit"], button, .btn-comprar {
+    display: inline-block;
+    padding: 8px 24px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #ffffff;
+    background: linear-gradient(180deg, var(--color-primario-claro) 0%, var(--color-primario) 100%);
+    border: none;
+    border-radius: var(--radio-chico);
+    cursor: pointer;
+    box-shadow: 0 3px 6px rgba(46, 125, 50, 0.2);
+    transition: opacity 0.2s ease, transform 0.1s ease;
+}
+
+input[type="submit"]:hover, button:hover {
+    opacity: 0.95;
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+input[type="submit"]:active, button:active {
+    transform: scale(0.98);
+}
+
+/* Imagen dinámica del Producto (Mayonesa, Gaseosa, etc.) */
+table img {
+    max-width: 160px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Enlaces de navegación */
+a {
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--color-primario-oscuro);
+    text-decoration: underline;
+}
+
+/* Identificadores específicos para la Canasta (Totales) */
+#resaltado {
+    font-weight: 700;
+    font-size: 1rem;
+    color: var(--color-primario-oscuro);
+    background: rgba(46, 125, 50, 0.08) !important;
+}
+
+#totales {
+    font-size: 1.35rem;
+    font-weight: 700;
+    text-align: right;
+    color: var(--color-primario-oscuro);
+    background: rgba(46, 125, 50, 0.05) !important;
+}
+
+
+/* Enlaces solo en filas de acción (canasta: td colspan="5") */
+td[colspan="5"] {
+    text-align: center;
+    padding: 0.85rem;
+    background: #f4fafc;
+}
+
+td[colspan="5"] a {
+    display: inline-block;
+    margin: 0.15rem 0.35rem;
+    padding: 0.45rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: var(--radio-chico);
+    transition: background 0.2s, color 0.2s;
+}
+
+td[colspan="5"] a[href="index.php"] {
+    color: var(--color-primario);
+    background: rgba(0, 102, 153, 0.1);
+    border: 1px solid var(--color-borde);
+}
+
+td[colspan="5"] a[href="index.php"]:hover {
+    background: rgba(0, 102, 153, 0.18);
+}
+
+td[colspan="5"] a[href="destruir.php"] {
+    color: #fff;
+    background: linear-gradient(180deg, #c75c5c 0%, #a94442 100%);
+    border: 1px solid #8b3a38;
+}
+
+td[colspan="5"] a[href="destruir.php"]:hover {
+    filter: brightness(1.05);
+}
+
+img, 
+center img, 
+p img, 
+body img {
+    display: block !important;
+    max-width: 500px !important; /* ← Restaura el tamaño compacto original del banner */
+    width: 100% !important;
+    height: auto !important;
+    margin: 20px auto !important; /* ← Lo mantiene perfectamente centrado */
+    border-radius: var(--radio-chico) !important;
+}
+
+/* Forzar que la foto de la Mayonesa/Gaseosa NO se estire con la regla anterior */
+td img, 
+td[rowspan] img {
+    max-width: 160px !important;
+    width: auto !important;
+    margin: 0 auto !important;
+}
+
+body, 
+body * {
+    text-align: center !important;
+}

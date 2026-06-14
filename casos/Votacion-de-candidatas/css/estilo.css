@@ -1,0 +1,162 @@
+:root {
+  /* Paleta Verde Claro e Institucional inspirada en el proyecto anterior */
+  --color-fondo: #f1f8e9;               /* Fondo menta muy claro y limpio */
+  --color-fondo-overlay: rgba(255, 255, 255, 0.92);
+  --color-primario: #2e7d32;            /* Verde corporativo para textos y énfasis */
+  --color-primario-medio: #388e3c;      /* Verde medio para transiciones */
+  --color-primario-claro: #4caf50;      /* Verde claro vibrante para botones */
+  --color-accento-suave: #e8f5e9;       /* Fondo de tarjetas o filas */
+  --color-texto: #1b5e20;               /* Verde oscuro profundo para máxima legibilidad */
+  --color-texto-suave: #558b2f;         /* Verde olivo suave para elementos secundarios */
+  --color-borde: #c8e6c9;               /* Verde menta suave para los bordes de tablas */
+  --color-tarjeta: #ffffff;
+  
+  /* Configuración de Sombras y Efectos Estructurales */
+  --rgb-sombra: 27, 94, 32;
+  --sombra-suave: 0 8px 32px rgba(var(--rgb-sombra), 0.06);
+  --sombra-media: 0 12px 40px rgba(var(--rgb-sombra), 0.10);
+  --sombra-foto: 0 6px 24px rgba(var(--rgb-sombra), 0.14);
+  --sombra-boton: 0 4px 14px rgba(76, 175, 80, 0.4);
+  --radio: 12px;
+  --radio-chico: 8px;
+  
+  /* Tipografía Refrescada (Limpia, moderna y profesional) */
+  --font-ui: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+  --font-display: "Segoe UI", Arial, Helvetica, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font: 15px/1.55 var(--font-ui);
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+  background-image:
+    linear-gradient(
+      165deg,
+      var(--color-fondo-overlay) 0%,
+      rgba(241, 248, 233, 0.95) 45%,
+      rgba(255, 255, 255, 0.88) 100%
+    ),
+    url(../fondo.jpg); /* Mantiene la compatibilidad de ruta */
+  background-position: center;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+header #centrado {
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-texto-suave);
+  margin-bottom: 0.5rem;
+}
+
+#titulo {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--color-texto);
+  text-shadow: 0 2px 10px rgba(27, 94, 32, 0.15);
+}
+
+.tabla-voto,
+.tabla-resumen {
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+  border-collapse: separate;
+  border-spacing: 15px; /* Mantiene la separación y dimensiones visuales */
+}
+
+.tabla-voto td {
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.65);
+  padding: 20px;
+  border-radius: var(--radio);
+  border: 1px solid var(--color-borde);
+  box-shadow: var(--sombra-suave);
+  color: var(--color-texto);
+}
+
+/* Estilización específica para la sección de resultados inferiores */
+.tabla-resumen td#ganadora {
+  background-color: var(--color-accento-suave);
+  color: var(--color-texto);
+  font-weight: 700;
+  padding: 12px;
+  border-radius: var(--radio-chico);
+  border: 1px solid var(--color-borde);
+  text-align: center;
+  box-shadow: var(--sombra-suave);
+}
+
+footer {
+  margin-top: auto;
+  padding: 1.5rem 1rem 2rem;
+  text-align: center;
+}
+
+footer #centrado {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-texto-suave);
+  letter-spacing: 0.02em;
+}
+
+.candidata-foto {
+  display: block;
+  width: 240px;
+  max-width: 100%;
+  height: 240px;
+  margin-inline: auto;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radio-chico);
+  box-shadow: var(--sombra-foto);
+  outline: 4px solid #ffffff;
+  outline-offset: -4px;
+}
+
+.tabla-voto input[type="submit"] {
+  margin: 1rem 0 0.75rem;
+  padding: 0.6rem 2rem;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  cursor: pointer;
+  background: linear-gradient(180deg, var(--color-primario-claro), var(--color-primario));
+  box-shadow: var(--sombra-boton);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, filter 0.1s ease;
+}
+
+.tabla-voto input[type="submit"]:hover {
+  filter: brightness(1.08);
+  box-shadow: 0 6px 20px rgba(46, 125, 50, 0.45);
+  transform: translateY(-1px);
+}
+
+.tabla-voto input[type="submit"]:active {
+  transform: none;
+  box-shadow: var(--sombra-boton);
+}
